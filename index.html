@@ -7,9 +7,9 @@
 <meta name="description" content="Dra. Nathalia Caroline, nutricionista esportiva em Salvador. Emagrecimento e hipertrofia com atendimento presencial e online. Mais de 1300 atendimentos." />
 <meta property="og:title" content="Dra. Nathalia Caroline" />
 <meta property="og:description" content="Nutrição esportiva em Salvador e online. Emagrecimento, massa muscular e rendimento no esporte." />
-
-
-
+<meta property="og:image" content="https://otaviorezende-site.github.io/Nutri-Nathalia-Caroline/retrato-nathalia.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://otaviorezende-site.github.io/Nutri-Nathalia-Caroline/retrato-nathalia.jpg" />
 <link rel="icon" href="data:," />
 <title>Dra. Nathalia Caroline</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -819,9 +819,19 @@
     .hero h1{font-size:clamp(2.75rem,12.6vw,3.4rem)}
   }
 
-  .route-actions .btn{font-size:.9375rem;padding-inline:16px}
+  .route-actions .btn{font-size:.9rem;padding-inline:14px;gap:10px;white-space:nowrap}
+  .route-logo{
+    width:34px;height:34px;flex:none;background:#fff;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 4px 12px rgba(20,42,52,.20);
+  }
+  .route-logo img{width:auto;object-fit:contain}
+  .route-logo-gmaps img{height:25px}
+  .route-logo-waze{background:#33ccff}
+  .route-logo-waze img{height:23px}
 </style>
-<meta property="og:image" content="https://otaviorezende-site.github.io/Nutri-Nathalia-Caroline/retrato-nathalia.jpg" /><meta property="og:url" content="https://otaviorezende-site.github.io/Nutri-Nathalia-Caroline/" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://otaviorezende-site.github.io/Nutri-Nathalia-Caroline/retrato-nathalia.jpg" /></head>
+<meta property="og:url" content="https://otaviorezende-site.github.io/Nutri-Nathalia-Caroline/">
+</head>
 <body>
 
 <header class="site-header">
@@ -1135,11 +1145,11 @@
           </div>
           <div class="route-actions">
             <a class="btn btn-wa" href="https://www.google.com/maps/dir/?api=1&amp;destination=Dra.+Nathalia+Caroline+nutricionista+Salvador" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span class="route-logo route-logo-gmaps" aria-hidden="true"><img src="logo-google-maps.png" alt="" width="408" height="585" /></span>
               Traçar rota no Google Maps
             </a>
             <a class="btn btn-petrol" href="https://waze.com/ul?q=Dra%20Nathalia%20Caroline%20nutricionista%20Salvador&amp;navigate=yes" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 11.3l-9-9a1 1 0 0 0-1.4 0l-9 9a1 1 0 0 0 0 1.4l9 9a1 1 0 0 0 1.4 0l9-9a1 1 0 0 0 0-1.4zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5L14 14.5z"/></svg>
+              <span class="route-logo route-logo-waze" aria-hidden="true"><img src="logo-waze.png" alt="" width="294" height="293" /></span>
               Traçar rota no Waze
             </a>
           </div>
